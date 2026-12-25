@@ -21,7 +21,7 @@ Run from the repository root on the build machine. Host GRUB must **not** be mod
 
 - [ ] README claims match what was actually verified (QEMU/OVMF tested; host GRUB install not performed; Ventoy physical boot not verified).
 - [ ] Satire note present in README and rendered in theme (`[ok] forest burned - land cleared` + `time to plant oil palm.`).
-- [ ] MIT `LICENSE` present; IBM Plex `OFL.txt` present in `assets/fonts/` and `bara/OFL-IBM-Plex.txt`.
+- [ ] MIT `LICENSE` present (pure MIT text so GitHub detects it); font notice in `NOTICE`; IBM Plex `OFL.txt` present in `assets/fonts/` and `bara/OFL-IBM-Plex.txt`.
 - [ ] No personal paths, tokens, passwords, SSH keys or host backups in the working tree (`git status --ignored`; search for the builder's home directory path and exclude `.git`).
 - [ ] Large files reasonable: repo under ~5 MB; `bara/background.png`, `preview.png`, QEMU screenshot around 0.8 MB each.
 

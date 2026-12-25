@@ -1,0 +1,12 @@
+BARA — The Last Ember
+Copyright (c) 2026 samuelliquid21
+
+The theme, artwork, icons, scripts and documentation in this repository are
+licensed under the MIT License; see LICENSE.
+
+Fonts in assets/fonts/ (IBM Plex Sans and IBM Plex Mono) and the compiled .pf2
+font files derived from them in bara/ are licensed under the SIL Open Font
+License 1.1. See assets/fonts/OFL.txt and bara/OFL-IBM-Plex.txt.
+
+BARA is not affiliated with IBM, Fedora, Microsoft, or any OS vendor. Menu
+icons are original stylised drawings, not official logos.
