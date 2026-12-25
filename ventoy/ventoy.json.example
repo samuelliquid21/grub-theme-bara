@@ -1,0 +1,18 @@
+{
+  "theme": {
+    "file": "/ventoy/theme/bara/theme.txt",
+    "gfxmode": "1920x1080",
+    "display_mode": "GUI",
+    "ventoy_left": "6%",
+    "ventoy_top": "92%",
+    "ventoy_color": "#ffb347",
+    "fonts": [
+      "/ventoy/theme/bara/BaraMono13.pf2",
+      "/ventoy/theme/bara/BaraMono14.pf2",
+      "/ventoy/theme/bara/BaraMono16.pf2",
+      "/ventoy/theme/bara/BaraMonoMedium16.pf2",
+      "/ventoy/theme/bara/BaraMono22.pf2",
+      "/ventoy/theme/bara/BaraTitle70.pf2"
+    ]
+  }
+}
